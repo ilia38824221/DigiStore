@@ -1,0 +1,69 @@
+﻿@model DigiStore.ViewModels.Category.CategoryCreateViewModel
+
+@{
+    ViewData["Title"] = "افزودن دسته بندی";
+}
+
+<h2 class="mb-4">افزودن دسته بندی</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="EnglishTitle" class="form-label"></label>
+        <input asp-for="EnglishTitle" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Slug" class="form-label"></label>
+        <input asp-for="Slug" class="form-control" />
+        <span asp-validation-for="Slug" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ParentId" class="form-label"></label>
+
+        <select asp-for="ParentId"
+                asp-items="Model.ParentCategories"
+                class="form-select">
+
+            <option value="">بدون والد</option>
+
+        </select>
+
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+
+        <textarea asp-for="Description"
+                  class="form-control"
+                  rows="4"></textarea>
+
+    </div>
+
+    <button class="btn btn-success">
+
+        ذخیره
+
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+
+        بازگشت
+
+    </a>
+
+</form>
+
+@section Scripts {
+
+    <partial name="_ValidationScriptsPartial" />
+
+}

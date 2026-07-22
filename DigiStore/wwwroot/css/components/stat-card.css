@@ -1,0 +1,59 @@
+﻿.ds-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+    .ds-stat-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 40px rgba(0,0,0,.12);
+    }
+
+.ds-stat-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 30px;
+}
+
+.primary {
+    background: #2563EB;
+}
+
+.success {
+    background: #10B981;
+}
+
+.warning {
+    background: #F59E0B;
+}
+
+.danger {
+    background: #EF4444;
+}
+
+.ds-stat-title {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.ds-stat-value {
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 6px;
+}
+
+.ds-stat-percent {
+    color: #10B981;
+    margin-top: 6px;
+    font-weight: 700;
+}

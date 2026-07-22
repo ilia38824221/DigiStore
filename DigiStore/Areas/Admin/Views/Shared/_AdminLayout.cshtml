@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>@ViewData["Title"] - DigiStore</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet" />
+
+    <link href="~/css/base/reset.css" rel="stylesheet" />
+
+    <link href="~/css/base/variables.css" rel="stylesheet" />
+
+    <link href="~/css/base/typography.css" rel="stylesheet" />
+
+    <link href="~/css/layout/layout.css" rel="stylesheet" />
+
+    <link href="~/css/layout/navbar.css" rel="stylesheet" />
+
+    <link href="~/css/layout/sidebar.css" rel="stylesheet" />
+
+    <link href="~/css/components/buttons.css" rel="stylesheet" />
+
+    <link href="~/css/components/page-header.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+
+            @await Html.PartialAsync("_Sidebar")
+
+        </aside>
+
+        <div class="admin-main">
+
+            <header class="admin-navbar">
+
+                @await Html.PartialAsync("_Navbar")
+
+            </header>
+
+            <main class="admin-content">
+
+                @RenderBody()
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", false)
+
+</body>
+
+</html>

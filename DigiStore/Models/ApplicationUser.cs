@@ -24,6 +24,26 @@ namespace DigiStore.Models
         public DateTime RegisterDate { get; set; } = DateTime.Now;
 
         public bool IsActive { get; set; } = true;
+        public virtual ICollection<Address> Addresses { get; set; }
+                       = new HashSet<Address>();
+        public virtual ICollection<Favorite> Favorites { get; set; }
+            = new HashSet<Favorite>();
+
+        public virtual ICollection<ProductComment> ProductComments { get; set; }
+            = new HashSet<ProductComment>();
+
+        public virtual ICollection<ProductQuestion> ProductQuestions { get; set; }
+            = new HashSet<ProductQuestion>();
+
+        public virtual ICollection<Cart> Carts { get; set; }
+            = new HashSet<Cart>();
+
+        public virtual ICollection<Order> Orders { get; set; }
+            = new HashSet<Order>();
+
+    
+        public virtual ICollection<Payment> Payments { get; set; }
+            = new HashSet<Payment>();
 
         public string FullName
         {

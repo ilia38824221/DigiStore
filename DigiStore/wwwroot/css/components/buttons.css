@@ -1,0 +1,53 @@
+﻿/*=========================================================
+                DigiStore Buttons
+=========================================================*/
+
+.ds-btn {
+    border: none;
+    border-radius: var(--radius-md);
+    padding: 12px 22px;
+    cursor: pointer;
+    transition: .30s;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .ds-btn i {
+        font-size: 18px;
+    }
+
+.ds-btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+    .ds-btn-primary:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+.ds-btn-success {
+    background: var(--success);
+    color: white;
+}
+
+.ds-btn-danger {
+    background: var(--danger);
+    color: white;
+}
+
+.ds-btn-warning {
+    background: var(--warning);
+    color: white;
+}
+
+.ds-btn-outline {
+    background: white;
+    border: 1px solid var(--border);
+}
+
+    .ds-btn-outline:hover {
+        background: #f8fafc;
+    }

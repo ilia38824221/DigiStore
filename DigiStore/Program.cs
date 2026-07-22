@@ -4,7 +4,6 @@ using DigiStore.Repository;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using System.Globalization;
-
 var builder = WebApplication.CreateBuilder(args);
 
 // Database
@@ -42,7 +41,7 @@ builder.Services.ConfigureApplicationCookie(options =>
 
 // MVC
 builder.Services.AddControllersWithViews();
-
+builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 // Session
 builder.Services.AddDistributedMemoryCache();
 
@@ -53,9 +52,6 @@ builder.Services.AddSession(options =>
     options.Cookie.IsEssential = true;
     options.IdleTimeout = TimeSpan.FromHours(12);
 });
-
-// Repository
-builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
 // Persian Culture
 var culture = new CultureInfo("fa-IR");
@@ -77,16 +73,20 @@ app.UseHttpsRedirection();
 app.UseStaticFiles();
 
 app.UseRouting();
+app.UseSession();
+
 
 app.UseAuthentication();
 
 app.UseAuthorization();
 
-app.UseSession();
-
 app.MapControllerRoute(
     name: "areas",
-    pattern: "{area:exists}/{controller=Home}/{action=Index}/{id?}");
+    pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}");
+
+//app.MapControllerRoute(
+//    name: "areas",
+//    pattern: "{area:exists}/{controller=Home}/{action=Index}/{id?}");
 
 app.MapControllerRoute(
     name: "default",

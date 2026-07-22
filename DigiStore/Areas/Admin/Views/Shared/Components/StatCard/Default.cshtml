@@ -1,0 +1,33 @@
+﻿@model DigiStore.ViewModels.Shared.StatCardVM
+
+<div class="ds-stat-card">
+
+    <div class="ds-stat-icon @Model.Color">
+
+        <i class="@Model.Icon"></i>
+
+    </div>
+
+    <div class="ds-stat-content">
+
+        <span class="ds-stat-title">
+
+            @Model.Title
+
+        </span>
+
+        <h2>
+
+            @Model.Value
+
+        </h2>
+
+        <small>
+
+            @Model.Percent
+
+        </small>
+
+    </div>
+
+</div>

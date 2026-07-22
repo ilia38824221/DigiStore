@@ -1,0 +1,86 @@
+﻿/*=========================================================
+                    DigiStore Navbar
+=========================================================*/
+
+.ds-navbar {
+    height: 75px;
+    background: var(--navbar);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.ds-navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.ds-navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ds-navbar-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: .3s;
+    cursor: pointer;
+}
+
+    .ds-navbar-icon:hover {
+        background: #eef2ff;
+    }
+
+    .ds-navbar-icon i {
+        font-size: 20px;
+        color: var(--text);
+    }
+
+.ds-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ds-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .user-box img {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #e2e8f0;
+    }
+
+    .user-box span {
+        font-size: 14px;
+        font-weight: 600;
+        color: #334155;
+    }

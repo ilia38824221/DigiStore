@@ -1,0 +1,22 @@
+﻿@model DigiStore.ViewModels.Components.PageHeaderVM
+
+<div class="ds-page-header">
+
+    <div class="ds-page-title">
+
+        <h1>@Model.Title</h1>
+
+        <p>@Model.Description</p>
+
+    </div>
+
+    <a href="@Model.ButtonLink"
+       class="ds-btn ds-btn-primary">
+
+        <i class="@Model.ButtonIcon"></i>
+
+        @Model.ButtonText
+
+    </a>
+
+</div>

@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "داشبورد";
+}
+
+@await Component.InvokeAsync("PageHeader", new
+{
+    title = "داشبورد مدیریت",
+    description = "نمای کلی وضعیت فروشگاه",
+    buttonText = "افزودن محصول",
+    buttonLink = "/Admin/Product/Create",
+    buttonIcon = "bi bi-plus-circle"
+})
+
+<div class="mt-4">
+
+    <div class="row g-4">
+
+        <div class="col-xl-3 col-md-6">
+            @await Component.InvokeAsync("StatCard", new
+                        {
+                title = "محصولات",
+                        value = "120",
+                        icon = "bi bi-box",
+                        color = "primary",
+                        percent = "+5%"
+                        })
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            @await Component.InvokeAsync("StatCard", new
+                        {
+                title = "کاربران",
+                        value = "350",
+                        icon = "bi bi-people",
+                        color = "success",
+                        percent = "+8%"
+                        })
+        </div>
+
+    </div>
+
+</div>
